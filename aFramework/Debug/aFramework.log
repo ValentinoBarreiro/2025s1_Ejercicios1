@@ -1,0 +1,20 @@
+﻿  EjerciciosArboles.cpp
+  EjerciciosComienzo.cpp
+C:\Users\goran\Escritorio\Algoritmo 1\2025s1_Ejercicios1\EjerciciosComienzo.cpp(21,20): warning C4018: '<=': no coinciden signed/unsigned
+C:\Users\goran\Escritorio\Algoritmo 1\2025s1_Ejercicios1\EjerciciosComienzo.cpp(51,24): warning C4018: '<': no coinciden signed/unsigned
+C:\Users\goran\Escritorio\Algoritmo 1\2025s1_Ejercicios1\EjerciciosComienzo.cpp(105,20): warning C4018: '<': no coinciden signed/unsigned
+C:\Users\goran\Escritorio\Algoritmo 1\2025s1_Ejercicios1\EjerciciosComienzo.cpp(191,20): warning C4018: '<=': no coinciden signed/unsigned
+C:\Users\goran\Escritorio\Algoritmo 1\2025s1_Ejercicios1\EjerciciosComienzo.cpp(219,21): warning C4018: '<': no coinciden signed/unsigned
+  EjerciciosListas.cpp
+  Principal.cpp
+  Pruebas.cpp
+  PruebasArboles.cpp
+  PruebasAuxArboles.cpp
+  PruebasAuxComienzo.cpp
+  PruebasAuxListas.cpp
+  PruebasComienzo.cpp
+  PruebasListas.cpp
+  PruebasPropias.cpp
+  Generando código...
+C:\Users\goran\Escritorio\Algoritmo 1\2025s1_Ejercicios1\EjerciciosArboles.cpp(89,1): warning C4715: 'cantNodosEntreNiveles': no todas las rutas de acceso de control devuelven un valor
+  aFramework.vcxproj -> C:\Users\goran\Escritorio\Algoritmo 1\2025s1_Ejercicios1\Debug\aFramework.exe
